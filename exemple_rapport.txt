@@ -1,0 +1,21 @@
+simulation d'un serveur Ubuntu en production :
+
+--- RAPPORT SANTÉ SERVEUR ---
+Tue Dec 09 03:00:01 UTC 2025
+
+[1] Usage Disque :
+/dev/sda1        40G   18G   22G  45% /
+/dev/sda15      105M  6.1M   99M   6% /boot/efi
+
+[2] Utilisation Mémoire :
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       2.1Gi       3.2Gi        12Mi       2.4Gi       5.3Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+[3] Top 3 Processus CPU :
+    PID    PPID CMD                         %MEM %CPU
+   1345       1 /usr/bin/python3 app.py     12.5 45.2
+    890       1 /usr/sbin/mysqld             8.2 12.1
+    455       1 /usr/sbin/nginx              1.4  3.5
+
+--- FIN DU RAPPORT ---
